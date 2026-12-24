@@ -1,0 +1,8 @@
+{
+  "chemical_rows": 900,
+  "proxy_rows": 28,
+  "tie_preference_rows": 144,
+  "numeric_checks": 2316,
+  "status": "PASS",
+  "scope": "Independent arithmetic replay from source tables, fixed selections, and scenario scores; not independent MILP reoptimization or field validation"
+}

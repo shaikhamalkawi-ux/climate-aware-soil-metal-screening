@@ -14,9 +14,12 @@ python -m pip install -r requirements.txt
 python fetch_soil.py
 python -c "import zipfile; [zipfile.ZipFile(x).extractall('.') for x in ('POWER_data.zip','ERA5_data.zip')]"
 python analyze_r02.py
+python verify_r02.py
 python build_app_r02.py
+python build_figures_r02.py
 ```
 The two ZIPs hold both complete daily CSVs and original JSON snapshots with request metadata and hashes. The source code retains original R01 functions. For a fresh acquisition (provider revisions may differ), use fetch_climate.py and fetch_era.py. Exact Amman archive is included with its original CC BY 4.0 attribution, not relicensed; original Mafraq workbook is fetched from its public source. R02 outputs are in results_r02/. No private manuscript or restricted source material is included.
+Independent arithmetic replay checks 900 chemical retention rows, 28 proxy comparisons and 144 preference intervals: 2,316 numeric checks. See results_r02/independent_verification.json. This is not independent MILP optimization or field validation.
 
 ## Attribution and licensing
 - Mafraq: Al-Momani et al., Environments 13, 627 (2026), DOI 10.3390/environments13110627. Public original workbook, SHA-256 1f403f49d399643455cffaad47d4445dee8acfba40ca14b6452283bd9e7e6b8b; see fetch_soil.py.
