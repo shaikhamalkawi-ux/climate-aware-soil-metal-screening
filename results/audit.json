@@ -1,0 +1,35 @@
+{
+  "source_sha256": "1f403f49d399643455cffaad47d4445dee8acfba40ca14b6452283bd9e7e6b8b",
+  "records": 32,
+  "daily_climate_rows": 12784,
+  "retention_comparisons": 756,
+  "all_primary_checks": "PASS",
+  "provenance_flags": [
+    "Cd",
+    "Cr",
+    "sampling month unresolved",
+    "zero-distance centroid is not verified emission origin"
+  ],
+  "origins": [
+    32.38737111111111,
+    36.26922888888889
+  ],
+  "epochs": {
+    "early": [
+      1991,
+      2005
+    ],
+    "recent": [
+      2011,
+      2025
+    ]
+  },
+  "budget_k": [
+    4,
+    8,
+    12,
+    16
+  ],
+  "robust_proxy_scenarios": 8,
+  "chemical_targets_used_in_selection": false
+}

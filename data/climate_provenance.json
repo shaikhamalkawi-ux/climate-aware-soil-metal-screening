@@ -1,0 +1,415 @@
+[
+  {
+    "file": "power_1991_1995.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS10M%2CWD10M%2CGWETTOP&community=AG&longitude=36.26922888888889&latitude=32.387371111111115&start=19910101&end=19951231&format=JSON&time-standard=UTC",
+    "sha256": "f31ceb8f297e0cc945294c1b8fbd564a7cc387fea54278f3f9e8d3b4e6f08a4e",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.269,
+        32.387,
+        772.76
+      ]
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.6",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "19910101",
+      "end": "19951231"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "WS10M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 10 Meters"
+      },
+      "WD10M": {
+        "units": "Degrees",
+        "longname": "Wind Direction at 10 Meters"
+      },
+      "GWETTOP": {
+        "units": "1",
+        "longname": "Surface Soil Wetness"
+      }
+    },
+    "n": 1826
+  },
+  {
+    "file": "power_1996_2000.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS10M%2CWD10M%2CGWETTOP&community=AG&longitude=36.26922888888889&latitude=32.387371111111115&start=19960101&end=20001231&format=JSON&time-standard=UTC",
+    "sha256": "90190e2ecf00863ba2f336051c5c0c2877bd65d99025c915825f94cb879b0318",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.269,
+        32.387,
+        772.76
+      ]
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.6",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "19960101",
+      "end": "20001231"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "WS10M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 10 Meters"
+      },
+      "WD10M": {
+        "units": "Degrees",
+        "longname": "Wind Direction at 10 Meters"
+      },
+      "GWETTOP": {
+        "units": "1",
+        "longname": "Surface Soil Wetness"
+      }
+    },
+    "n": 1827
+  },
+  {
+    "file": "power_2001_2005.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS10M%2CWD10M%2CGWETTOP&community=AG&longitude=36.26922888888889&latitude=32.387371111111115&start=20010101&end=20051231&format=JSON&time-standard=UTC",
+    "sha256": "6f0bbcc2e693e0ff7beaf0a4a95885d30b5c89ad6316e09ab81e43b297992650",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.269,
+        32.387,
+        772.76
+      ]
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.6",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20010101",
+      "end": "20051231"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "WS10M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 10 Meters"
+      },
+      "WD10M": {
+        "units": "Degrees",
+        "longname": "Wind Direction at 10 Meters"
+      },
+      "GWETTOP": {
+        "units": "1",
+        "longname": "Surface Soil Wetness"
+      }
+    },
+    "n": 1826
+  },
+  {
+    "file": "power_2006_2010.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS10M%2CWD10M%2CGWETTOP&community=AG&longitude=36.26922888888889&latitude=32.387371111111115&start=20060101&end=20101231&format=JSON&time-standard=UTC",
+    "sha256": "028562284852098ee5d7ff239aa178248eff0aa0705593d9e1c690c577dd3efa",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.269,
+        32.387,
+        772.76
+      ]
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.6",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20060101",
+      "end": "20101231"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "WS10M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 10 Meters"
+      },
+      "WD10M": {
+        "units": "Degrees",
+        "longname": "Wind Direction at 10 Meters"
+      },
+      "GWETTOP": {
+        "units": "1",
+        "longname": "Surface Soil Wetness"
+      }
+    },
+    "n": 1826
+  },
+  {
+    "file": "power_2011_2015.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS10M%2CWD10M%2CGWETTOP&community=AG&longitude=36.26922888888889&latitude=32.387371111111115&start=20110101&end=20151231&format=JSON&time-standard=UTC",
+    "sha256": "b7b820e937c22137ccf8c3b46b62e0129b1d776131b431af4a7d65b7cd9f94bf",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.269,
+        32.387,
+        772.76
+      ]
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.6",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20110101",
+      "end": "20151231"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "WS10M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 10 Meters"
+      },
+      "WD10M": {
+        "units": "Degrees",
+        "longname": "Wind Direction at 10 Meters"
+      },
+      "GWETTOP": {
+        "units": "1",
+        "longname": "Surface Soil Wetness"
+      }
+    },
+    "n": 1826
+  },
+  {
+    "file": "power_2016_2020.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS10M%2CWD10M%2CGWETTOP&community=AG&longitude=36.26922888888889&latitude=32.387371111111115&start=20160101&end=20201231&format=JSON&time-standard=UTC",
+    "sha256": "ae7b84a80d1f9a7112114f80206e4f39b121df592f3317736633ca72527a42c6",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.269,
+        32.387,
+        772.76
+      ]
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.6",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20201231"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "WS10M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 10 Meters"
+      },
+      "WD10M": {
+        "units": "Degrees",
+        "longname": "Wind Direction at 10 Meters"
+      },
+      "GWETTOP": {
+        "units": "1",
+        "longname": "Surface Soil Wetness"
+      }
+    },
+    "n": 1827
+  },
+  {
+    "file": "power_2021_2025.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS10M%2CWD10M%2CGWETTOP&community=AG&longitude=36.26922888888889&latitude=32.387371111111115&start=20210101&end=20251231&format=JSON&time-standard=UTC",
+    "sha256": "d73898061924ce2dc6d70cca82d08cbd55c310f1016368c5790d6499dbe77847",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.269,
+        32.387,
+        772.76
+      ]
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.6",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20210101",
+      "end": "20251231"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "WS10M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 10 Meters"
+      },
+      "WD10M": {
+        "units": "Degrees",
+        "longname": "Wind Direction at 10 Meters"
+      },
+      "GWETTOP": {
+        "units": "1",
+        "longname": "Surface Soil Wetness"
+      }
+    },
+    "n": 1826
+  }
+]
