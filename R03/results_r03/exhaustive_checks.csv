@@ -1,0 +1,3 @@
+frame,n,k,sets_enumerated,exact_exhaustive_proxy_optimum,MILP_proxy_optimum,absolute_difference
+Portugal_all,36,5,376992,0.9647435897435896,0.9647435897435896,0.0
+Portugal_matched,24,3,2024,0.9448818897637796,0.9448818897637796,0.0

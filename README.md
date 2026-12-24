@@ -1,6 +1,12 @@
+# Current release: R03 — independent GEMAS Portugal / three climate products
+
+[Explorer](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/) · [R03 methods, code and exact matched data](R03/README.md) · [R02 explorer](r02/index.html) · [R01 explorer](r01/index.html). R03 extends the Jordan case with documented WGS84 coordinates for 36 agricultural sites and 40,320 climate months; 24 sites share three products. Conference manuscript in author review.
+
+---
+
 # Current release: R02 — cross-product and geographic audit
 
-[Open R02 explorer](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/) · [R02 code, inputs, results and attribution](R02/README.md) · [R01 explorer](r01/index.html). Two soil archives, two climate products, 900 chemical retention outcomes, 20 origin sensitivities. The new conference manuscript is under author review.
+[Open R02 explorer](r02/index.html) · [R02 code, inputs, results and attribution](R02/README.md) · [R01 explorer](r01/index.html). Two soil archives, two climate products, 900 chemical retention outcomes, 20 origin sensitivities. The new conference manuscript is under author review.
 
 ---
 

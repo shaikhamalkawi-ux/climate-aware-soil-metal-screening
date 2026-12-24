@@ -1,0 +1,17 @@
+{
+  "soil_records": 36,
+  "matched_sites": 24,
+  "monthly_rows": 40320,
+  "scenarios": {
+    "Portugal_all": 16,
+    "Portugal_matched": 24
+  },
+  "chemical_rows": 920,
+  "proxy_rows": 92,
+  "sensitivity_runs": 40,
+  "exhaustive_sets": 379016,
+  "max_coordinate_abs_error": 4.989999524696032e-10,
+  "origin": "not documented: no directional/proximity proxy",
+  "chemistry_used_in_selection": false,
+  "status": "PASS"
+}

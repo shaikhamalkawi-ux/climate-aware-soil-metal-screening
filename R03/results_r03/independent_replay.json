@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "coordinate_records": 36,
+  "monthly_records": 40320,
+  "proxy_recomputed": 92,
+  "chemical_recomputed": 920,
+  "exhaustive_subsets": 379016,
+  "max_abs_replay_error": 4.440892098500626e-16,
+  "raw_hashes_checked": 46
+}

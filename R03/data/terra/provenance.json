@@ -1,0 +1,26 @@
+[
+  {
+    "var": "ws",
+    "url": "https://thredds.northwestknowledge.net/thredds/ncss/grid/agg_terraclimate_ws_1950_CurrentYear_GLOBE.nc?var=ws&north=41.85&south=36.98&west=-9.42&east=-6.42&time_start=1991-01-01T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&horizStride=1&accept=netcdf&addLatLon=true",
+    "file": "ws.nc",
+    "sha256": "75eb9de46f1f1e6dee05be2cbdf7482dad8f23f0a32e54b26b12e0badc0807e1"
+  },
+  {
+    "var": "ppt",
+    "url": "https://thredds.northwestknowledge.net/thredds/ncss/grid/agg_terraclimate_ppt_1950_CurrentYear_GLOBE.nc?var=ppt&north=41.85&south=36.98&west=-9.42&east=-6.42&time_start=1991-01-01T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&horizStride=1&accept=netcdf&addLatLon=true",
+    "file": "ppt.nc",
+    "sha256": "ab84e0d37cdbc81ef6201742b92a50467b23f86b8a2a68e7a9c97a24829aa33a"
+  },
+  {
+    "var": "tmax",
+    "url": "https://thredds.northwestknowledge.net/thredds/ncss/grid/agg_terraclimate_tmax_1950_CurrentYear_GLOBE.nc?var=tmax&north=41.85&south=36.98&west=-9.42&east=-6.42&time_start=1991-01-01T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&horizStride=1&accept=netcdf&addLatLon=true",
+    "file": "tmax.nc",
+    "sha256": "10d4331653ab73ef66f54bd7f0d4f00c9b71e98d75b3446f2661bcfca54a1d77"
+  },
+  {
+    "var": "tmin",
+    "url": "https://thredds.northwestknowledge.net/thredds/ncss/grid/agg_terraclimate_tmin_1950_CurrentYear_GLOBE.nc?var=tmin&north=41.85&south=36.98&west=-9.42&east=-6.42&time_start=1991-01-01T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&horizStride=1&accept=netcdf&addLatLon=true",
+    "file": "tmin.nc",
+    "sha256": "256959e24b54fa8cb3c8bc8f29f1f7b191a6dba90ed498b5aea26877d71a6bef"
+  }
+]

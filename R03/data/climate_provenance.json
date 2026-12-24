@@ -1,0 +1,440 @@
+[
+  {
+    "source": "ERA5",
+    "key": "0",
+    "ids": [
+      3006,
+      3061,
+      3147,
+      3149
+    ],
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9333%2C37.0667%2C37.9833%2C40.0000&longitude=-8.9333%2C-8.2833%2C-8.5500%2C-7.3167&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_mean&models=era5_seamless&wind_speed_unit=ms&timezone=GMT",
+    "file": "ERA5_0.json",
+    "sha256": "10076b4905afe5afc0849845c1401a92b37bdad1f1df2cd901e36793df9d5b2d"
+  },
+  {
+    "source": "ERA5",
+    "key": "1",
+    "ids": [
+      3224,
+      3249,
+      3270,
+      3285
+    ],
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.0500%2C38.6167%2C37.6167%2C41.3500&longitude=-7.9833%2C-7.5333%2C-7.8500%2C-7.6500&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_mean&models=era5_seamless&wind_speed_unit=ms&timezone=GMT",
+    "file": "ERA5_1.json",
+    "sha256": "cca05ba398947bcc1bbc5c31c891440c12ce2b5dd6dd3b5fea62658337205a4b"
+  },
+  {
+    "source": "ERA5",
+    "key": "2",
+    "ids": [
+      3392,
+      3410,
+      3537,
+      3753
+    ],
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.3833%2C41.6667%2C39.6833%2C41.7667&longitude=-8.5667%2C-8.3833%2C-8.9833%2C-7.8000&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_mean&models=era5_seamless&wind_speed_unit=ms&timezone=GMT",
+    "file": "ERA5_2.json",
+    "sha256": "a29bb31694b1773e5b0b3b00becfc6d68ae754a3e217776869cca9fb1670c852"
+  },
+  {
+    "source": "ERA5",
+    "key": "3",
+    "ids": [
+      3817,
+      3839,
+      3908,
+      3933
+    ],
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.3000%2C40.5667%2C39.4667%2C38.1500&longitude=-8.4167%2C-6.8333%2C-7.7167%2C-7.4333&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_mean&models=era5_seamless&wind_speed_unit=ms&timezone=GMT",
+    "file": "ERA5_3.json",
+    "sha256": "4bcc9a5a815a9d23fa316532672c718d0ece26e04d11413c761f81cfe89c3eb3"
+  },
+  {
+    "source": "ERA5",
+    "key": "6",
+    "ids": [
+      4510,
+      4682,
+      4734,
+      4784
+    ],
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.0667%2C40.7833%2C39.0333%2C38.5167&longitude=-8.9000%2C-8.1000%2C-7.6667%2C-8.0000&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_mean&models=era5_seamless&wind_speed_unit=ms&timezone=GMT",
+    "file": "ERA5_6.json",
+    "sha256": "b76f5fd6f50cc1a50d960aaa0c619e6b43ed32ef374bc8dbadf8c21a3f8d56bf"
+  },
+  {
+    "source": "ERA5",
+    "key": "7",
+    "ids": [
+      4973,
+      5161,
+      5237,
+      5255
+    ],
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.3500%2C40.9000%2C41.4333%2C40.4000&longitude=-7.9833%2C-7.5500%2C-7.1000%2C-7.4333&start_date=1991-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_mean&models=era5_seamless&wind_speed_unit=ms&timezone=GMT",
+    "file": "ERA5_7.json",
+    "sha256": "8ad38259115366d387f8c095f7e266f01cd911275c2612fdd6bb4e1b2d9962f6"
+  },
+  {
+    "source": "POWER",
+    "key": "3006",
+    "ids": [
+      3006
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.9333&latitude=38.9333&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3006.json",
+    "sha256": "a4b334df8713e110c27639df3fdeb016ce476d4c7ad934878b6a9d64ccd23d56"
+  },
+  {
+    "source": "POWER",
+    "key": "3061",
+    "ids": [
+      3061
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.2833&latitude=37.0667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3061.json",
+    "sha256": "e4831fb6c6e60596539914411344be766d097a2af0b2a818d9c39cfe661d88d2"
+  },
+  {
+    "source": "POWER",
+    "key": "3147",
+    "ids": [
+      3147
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.5500&latitude=37.9833&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3147.json",
+    "sha256": "14c91d428214d240fd5a6093705aa19a53b1683e58c233f8b0ba3309f35e4133"
+  },
+  {
+    "source": "POWER",
+    "key": "3149",
+    "ids": [
+      3149
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.3167&latitude=40.0000&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3149.json",
+    "sha256": "15703413f2241a05896e616689c943ff680abf381d732b498233038e64b813bf"
+  },
+  {
+    "source": "POWER",
+    "key": "3224",
+    "ids": [
+      3224
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.9833&latitude=38.0500&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3224.json",
+    "sha256": "293474cdb492345d19db0f3ee3fee969566fb4a16361a65c0c493e11bf42a1b7"
+  },
+  {
+    "source": "POWER",
+    "key": "3249",
+    "ids": [
+      3249
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.5333&latitude=38.6167&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3249.json",
+    "sha256": "835de3ad543a8d22e1094fe18633df8b70d76a0ee8fd61ff9cf2f2208d8cdcaa"
+  },
+  {
+    "source": "POWER",
+    "key": "3270",
+    "ids": [
+      3270
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.8500&latitude=37.6167&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3270.json",
+    "sha256": "3358cadeac191f8e728f40ceae0e8f5bd2100828c8be5af7698419001f57ae3d"
+  },
+  {
+    "source": "POWER",
+    "key": "3285",
+    "ids": [
+      3285
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.6500&latitude=41.3500&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3285.json",
+    "sha256": "42f1a87aa443e173d40bdcef35fb878a1e8380123c327aef2b11a87ff7f0c1c9"
+  },
+  {
+    "source": "POWER",
+    "key": "3392",
+    "ids": [
+      3392
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.5667&latitude=38.3833&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3392.json",
+    "sha256": "c97262eb95232f17b1c542578003787f96543159a514509d9cf9700f37a97921"
+  },
+  {
+    "source": "POWER",
+    "key": "3410",
+    "ids": [
+      3410
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.3833&latitude=41.6667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3410.json",
+    "sha256": "75fda3bd2289c6d476c12aaf23e9408854a35d3aa7c4ef0dee1fdf28393d1aa3"
+  },
+  {
+    "source": "POWER",
+    "key": "3537",
+    "ids": [
+      3537
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.9833&latitude=39.6833&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3537.json",
+    "sha256": "211f6e7357a3989b806f554af55ac6d9a2f75bdf49da745f712cf9680f2f714c"
+  },
+  {
+    "source": "POWER",
+    "key": "3753",
+    "ids": [
+      3753
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.8000&latitude=41.7667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3753.json",
+    "sha256": "c2584ac1e46d403643f8dfaaf5f0e69e1f3a2f6a15d94a0c83f6f0d2319341f6"
+  },
+  {
+    "source": "POWER",
+    "key": "3817",
+    "ids": [
+      3817
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.4167&latitude=39.3000&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3817.json",
+    "sha256": "eed1de71bd51a6dafba1c3f66db4eea06eba0e0fc3aaf4a711523c94a06b0b46"
+  },
+  {
+    "source": "POWER",
+    "key": "3839",
+    "ids": [
+      3839
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-6.8333&latitude=40.5667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3839.json",
+    "sha256": "7f798b847c0e059269062193d02619b3d5e19f56b8ebe48e954eb28e20e0525a"
+  },
+  {
+    "source": "POWER",
+    "key": "3908",
+    "ids": [
+      3908
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.7167&latitude=39.4667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3908.json",
+    "sha256": "4e8c413de899e494cb0805528d2bc832a4a364b2ea7dafe31670ce5136bb13f8"
+  },
+  {
+    "source": "POWER",
+    "key": "3933",
+    "ids": [
+      3933
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.4333&latitude=38.1500&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_3933.json",
+    "sha256": "da252d47b2d5513466cc1b0cb976d8f238d96f7b652631b4ffa39ecaf10fc9f1"
+  },
+  {
+    "source": "POWER",
+    "key": "4013",
+    "ids": [
+      4013
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.4667&latitude=39.8167&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4013.json",
+    "sha256": "dce406227461e840dc10c5e0fab0f4062b028656ef6ea20d7fa63aa515752c4b"
+  },
+  {
+    "source": "POWER",
+    "key": "4029",
+    "ids": [
+      4029
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-6.5000&latitude=41.5167&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4029.json",
+    "sha256": "faa3154a47437be489cb1e71bde9a4e26a0e9692ed31ae2124d7f3a67350634a"
+  },
+  {
+    "source": "POWER",
+    "key": "4048",
+    "ids": [
+      4048
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.2500&latitude=41.2500&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4048.json",
+    "sha256": "de80a2772498ed5328480623351398b01a8cacc8709b2771ae1bd5b2b6aba2e2"
+  },
+  {
+    "source": "POWER",
+    "key": "4086",
+    "ids": [
+      4086
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.6500&latitude=40.7500&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4086.json",
+    "sha256": "c7215393da3f71af9484e738db1ef5db7363d13518d2cee629bff05bb1ee885b"
+  },
+  {
+    "source": "POWER",
+    "key": "4272",
+    "ids": [
+      4272
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-9.3333&latitude=38.6833&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4272.json",
+    "sha256": "b4156f6d2a02f2d66a2983f0225412cc5526495cdd2fcca9d75e6dadeea5b250"
+  },
+  {
+    "source": "POWER",
+    "key": "4310",
+    "ids": [
+      4310
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.7333&latitude=37.1667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4310.json",
+    "sha256": "46f133bae1b5fbcc5a22948a40425537a212bbefa0ee63b3a95b35596a7881eb"
+  },
+  {
+    "source": "POWER",
+    "key": "4376",
+    "ids": [
+      4376
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.2333&latitude=38.9667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4376.json",
+    "sha256": "28229c15f117a8b441210598eba4b0fc13370b0b566bd324d357a99c81e60543"
+  },
+  {
+    "source": "POWER",
+    "key": "4416",
+    "ids": [
+      4416
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-6.9167&latitude=40.9333&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4416.json",
+    "sha256": "0f4ea5e58af03407833a7706ebb0a4d29cca0cd35ddb0f5804ca1a127410cad3"
+  },
+  {
+    "source": "POWER",
+    "key": "4510",
+    "ids": [
+      4510
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.9000&latitude=37.0667&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4510.json",
+    "sha256": "adbdad10255dce2a9da51969ff69649506c2e470d7130f359c6c50728bcb94e1"
+  },
+  {
+    "source": "POWER",
+    "key": "4682",
+    "ids": [
+      4682
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.1000&latitude=40.7833&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4682.json",
+    "sha256": "13a57136f57caac80dd58a4a696063d87ee1a0ebc9702c72383c71987e7d98b3"
+  },
+  {
+    "source": "POWER",
+    "key": "4734",
+    "ids": [
+      4734
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.6667&latitude=39.0333&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4734.json",
+    "sha256": "f5d8836a62b00fa93b5ef9ceaec91cd8787cc119d25bd778c1a1855f10dafe41"
+  },
+  {
+    "source": "POWER",
+    "key": "4784",
+    "ids": [
+      4784
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.0000&latitude=38.5167&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4784.json",
+    "sha256": "78147af0984d585fe52f198f501c0518de16d6930de9268a8dd64a03495c84d4"
+  },
+  {
+    "source": "POWER",
+    "key": "4973",
+    "ids": [
+      4973
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.9833&latitude=40.3500&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_4973.json",
+    "sha256": "e2a4f245491491020ec3220f07c89271f02a5ecd3c87ae5db12c119c2c0b5258"
+  },
+  {
+    "source": "POWER",
+    "key": "5161",
+    "ids": [
+      5161
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.5500&latitude=40.9000&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_5161.json",
+    "sha256": "9551a12c6cfc57746d34ce5585d0d4acf219d803bebac3e7e7af335032b1499e"
+  },
+  {
+    "source": "POWER",
+    "key": "5237",
+    "ids": [
+      5237
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.1000&latitude=41.4333&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_5237.json",
+    "sha256": "bd0886e5b6cb4ae893bd8b42008fe9ba7aa832cc0475139f29181e6ac7dbbfa6"
+  },
+  {
+    "source": "POWER",
+    "key": "5255",
+    "ids": [
+      5255
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.4333&latitude=40.4000&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_5255.json",
+    "sha256": "dc878f1af6b28dde24f03a224d4ae3e1306214f2e5d2b195a4ceb140864430a0"
+  },
+  {
+    "source": "POWER",
+    "key": "5338",
+    "ids": [
+      5338
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.8833&latitude=39.2500&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_5338.json",
+    "sha256": "9063d9477e13c20cb0ffe6a9638bbee2e323e1bc66fc029a35b8aa8aacd94128"
+  },
+  {
+    "source": "POWER",
+    "key": "5343",
+    "ids": [
+      5343
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-7.8667&latitude=39.9333&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_5343.json",
+    "sha256": "fc00086a9df423df2731c4a667f8f04856ca1963a1509420ae789e99c834b806"
+  },
+  {
+    "source": "POWER",
+    "key": "5459",
+    "ids": [
+      5459
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.5667&latitude=40.2167&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_5459.json",
+    "sha256": "05a1c6fdedf9727a7ee96f04f427b5ea1e6c0e898f82d296bc3f1fea82d87821"
+  },
+  {
+    "source": "POWER",
+    "key": "5474",
+    "ids": [
+      5474
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CWS10M%2CPRECTOTCORR&community=AG&longitude=-8.4667&latitude=37.5000&start=1991&end=2025&format=JSON&time-standard=UTC",
+    "file": "POWER_5474.json",
+    "sha256": "5a52b31f0d363bef18dac7470684c6a728f3edd9ba214f534f95a29fff0b58fe"
+  }
+]
