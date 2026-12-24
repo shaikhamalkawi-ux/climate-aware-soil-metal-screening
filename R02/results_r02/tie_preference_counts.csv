@@ -1,0 +1,17 @@
+site,k,budget_fraction,target,magnetic,proximity,undetermined
+Amman-Airport,5,0.125,archived_concentration,0,0,8
+Amman-Airport,11,0.25,archived_concentration,0,0,8
+Amman-Airport,16,0.375,archived_concentration,4,0,4
+Amman-Airport,22,0.5,archived_concentration,8,0,0
+Mafraq,4,0.125,F1,2,3,2
+Mafraq,4,0.125,NR,1,5,1
+Mafraq,4,0.125,SUM,2,3,2
+Mafraq,8,0.25,F1,2,3,2
+Mafraq,8,0.25,NR,1,6,0
+Mafraq,8,0.25,SUM,2,5,0
+Mafraq,12,0.375,F1,4,3,0
+Mafraq,12,0.375,NR,3,4,0
+Mafraq,12,0.375,SUM,3,4,0
+Mafraq,16,0.5,F1,4,1,2
+Mafraq,16,0.5,NR,2,1,4
+Mafraq,16,0.5,SUM,4,0,3

@@ -1,0 +1,16 @@
+{
+  "POWER_days": 12784,
+  "ERA5_days": 12784,
+  "mafraq_records": 32,
+  "amman_records": 43,
+  "chemical_comparisons": 900,
+  "proxy_scenarios": 16,
+  "origin_sensitivity_runs": 20,
+  "primary_weight": 0.5,
+  "all_checks": "PASS",
+  "amman_climate_eligibility": "HOLD: inconsistent GPS text and unverified direction relative to highway",
+  "chemical_targets_used_in_selection": false,
+  "source_daily_temperature_correlation": 0.9950611651646893,
+  "source_daily_wind_speed_correlation": 0.8352206842848046,
+  "mean_wind_direction_cosine": 0.9039015015458595
+}

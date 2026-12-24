@@ -1,3 +1,9 @@
+# Current release: R02 — cross-product and geographic audit
+
+[Open R02 explorer](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/) · [R02 code, inputs, results and attribution](R02/README.md) · [R01 explorer](r01/index.html). Two soil archives, two climate products, 900 chemical retention outcomes, 20 origin sensitivities. The new conference manuscript is under author review.
+
+---
+
 # Climate-Aware Soil-Metal Screening
 Exploratory research software (R01, December 2026). This repository evaluates climate-informed **fixed-budget assay prioritization**, not the prediction of current soil concentrations. The regional daily climate series has 12,784 dates (1991–2025) and is linked to 32 historic Mafraq, Jordan soil records. Chemistry is used only for retrospective evaluation, never to choose records.
 
@@ -9,9 +15,8 @@ python fetch_climate.py
 python analyze.py
 python ablation.py
 python build_app.py
-python build_figures.py
 ```
-Open `index.html` locally or use the [verified GitHub Pages deployment](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/). Full raw API responses and climate source hashes are written to `data/`. The original soil workbook is fetched from its original public repository, rather than re-licensed here.
+Open `index.html` locally or use the GitHub Pages deployment (when available). Full raw API responses and climate source hashes are written to `data/`. The original soil workbook is fetched from its original public repository, rather than re-licensed here.
 
 ## Decision logic
 - Fixed reference origin: mean of the five archived zero-distance coordinates; not a surveyed emission source.

@@ -1,0 +1,9 @@
+k,rule_a,rule_b,overlap,jaccard
+4,POWER_only,ERA5_only,4,1.0
+4,joint,wetness_rank_joint,4,1.0
+8,POWER_only,ERA5_only,7,0.7777777777777778
+8,joint,wetness_rank_joint,8,1.0
+12,POWER_only,ERA5_only,11,0.8461538461538461
+12,joint,wetness_rank_joint,12,1.0
+16,POWER_only,ERA5_only,14,0.7777777777777778
+16,joint,wetness_rank_joint,15,0.8823529411764706
