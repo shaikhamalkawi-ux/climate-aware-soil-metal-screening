@@ -1,3 +1,9 @@
+# R04: All-optimal and near-optimal chemical retention bounds
+
+[Latest release: R04](R04/README.md) — independent Yunfu and Louisiana workbooks, integer proxy thresholds, 120 primary target-budget cells, 480 witness extrema and 516,979 independently enumerated candidate sets. [Live explorer](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/). All earlier releases preserved.
+
+---
+
 # Current release: R03 — independent GEMAS Portugal / three climate products
 
 [Explorer](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/) · [R03 methods, code and exact matched data](R03/README.md) · [R02 explorer](r02/index.html) · [R01 explorer](r01/index.html). R03 extends the Jordan case with documented WGS84 coordinates for 36 agricultural sites and 40,320 climate months; 24 sites share three products. Conference manuscript in author review.

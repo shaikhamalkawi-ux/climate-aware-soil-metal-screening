@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "frames": 5,
+  "budgets": 20,
+  "target_budget_cells": 120,
+  "extrema_MILP": 480,
+  "exhaustive_lists": 516979,
+  "exhaustive_frames_budgets": 7,
+  "Yunfu_unique": 53,
+  "Louisiana_horizons": 72,
+  "Louisiana_groups": 13,
+  "Louisiana_censored": {
+    "Cr": 0,
+    "Mn": 0,
+    "Fe": 0,
+    "Cu": 19,
+    "Zn": 2,
+    "As": 6,
+    "Pb": 3
+  },
+  "source_hashes": {
+    "yunfu_magnetic.xlsx": "14e848baa0bb1303b99579c7628290ff976a088e3caa0796ee1e9732a7ae8d2c",
+    "louisiana.xlsx": "6a1f1c337100cb21aebc5e6eda55a6d583d4c00e7c6ba72368e46136a0cfd51a"
+  },
+  "strict_improvement_infeasible_checks": 20
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "frame": "Portugal_all",
+    "k": 5,
+    "sets": 376992,
+    "exact_count": 1,
+    "near_count": 5,
+    "strict_count": 0
+  },
+  {
+    "frame": "Portugal_matched",
+    "k": 3,
+    "sets": 2024,
+    "exact_count": 1,
+    "near_count": 1,
+    "strict_count": 0
+  },
+  {
+    "frame": "Portugal_matched",
+    "k": 6,
+    "sets": 134596,
+    "exact_count": 1,
+    "near_count": 2,
+    "strict_count": 0
+  },
+  {
+    "frame": "Louisiana_shallow",
+    "k": 2,
+    "sets": 78,
+    "exact_count": 1,
+    "near_count": 1,
+    "strict_count": 0
+  },
+  {
+    "frame": "Louisiana_shallow",
+    "k": 3,
+    "sets": 286,
+    "exact_count": 1,
+    "near_count": 1,
+    "strict_count": 0
+  },
+  {
+    "frame": "Louisiana_shallow",
+    "k": 5,
+    "sets": 1287,
+    "exact_count": 1,
+    "near_count": 1,
+    "strict_count": 0
+  },
+  {
+    "frame": "Louisiana_shallow",
+    "k": 7,
+    "sets": 1716,
+    "exact_count": 1,
+    "near_count": 1,
+    "strict_count": 0
+  }
+]

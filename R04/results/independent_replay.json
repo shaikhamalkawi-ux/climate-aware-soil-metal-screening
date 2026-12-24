@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "score_cells_recomputed": 1757,
+  "chemical_extrema_witnesses_checked": 480,
+  "max_retention_replay_error": 1.1102230246251565e-16,
+  "monthly_rows": 40320,
+  "scope": "Recomputed real-input score and feasible witness checks. Optimality/infeasibility beyond enumerated cases uses numerical HiGHS, not a formal proof."
+}
