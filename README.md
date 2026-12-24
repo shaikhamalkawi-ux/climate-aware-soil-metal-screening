@@ -9,8 +9,9 @@ python fetch_climate.py
 python analyze.py
 python ablation.py
 python build_app.py
+python build_figures.py
 ```
-Open `index.html` locally or use the GitHub Pages deployment (when available). Full raw API responses and climate source hashes are written to `data/`. The original soil workbook is fetched from its original public repository, rather than re-licensed here.
+Open `index.html` locally or use the [verified GitHub Pages deployment](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/). Full raw API responses and climate source hashes are written to `data/`. The original soil workbook is fetched from its original public repository, rather than re-licensed here.
 
 ## Decision logic
 - Fixed reference origin: mean of the five archived zero-distance coordinates; not a surveyed emission source.
