@@ -1,0 +1,21 @@
+# R05 — Country-held-out soil-metal assay prioritization
+Research release, 25 December 2026. Four country holdouts (680 actual held-out sites), five-country source archive (716 sites), nine targets, 10/25/40% budgets. Portugal (36 sites) remains a reference/development cohort. Code and independent replay by project 131c Env, Ghassan Malkawi. This is a retrospective research prototype, not a contamination diagnosis.
+
+**Result:** the joint maximin predicted portfolio improves measured weakest-target retention against primary magnetism in 8/12 tests, but loses in 4/12. Predicted minimum 99.27–100%, measured 28.92–85.19%. Of 324 exact/near target intervals, 295 are numerically sharp; 29 remain witness-only. 12/12 joint strict-improvement checks are infeasible numerically (47/48 including feature variants). All 648 endpoint witnesses and 864 rule-target evaluations independently replayed. 4,096 independently enumerated subsets in twelve small cases. Spatial block sensitivity crosses zero in 11/12 cases.
+
+## Quick start
+Python 3.11+ with pinned packages in requirements.txt. No test-country chemistry is used for score fitting or list construction. Exact float results may differ by solver version or chosen tied witness; replay checks reported witness feasibility and values. The independent verifier is based on captured outputs.
+
+1. Obtain official GSI GEMAS agricultural soil source ZIP from https://gsi.geodata.gov.ie/downloads/Geochemistry/Data/IE_GSI_GEMAS_Geochemistry_Agricultural_Grazing_Land_Soil_EU_WGS84.zip ; save as raw/gemas_source.zip. SHA-256 must equal 5d12bc896f2899ed405d1f41bec7a6648febb5d5ffc5de9ab9da8db14786f9b4. The provider returned HTTP 503 during this release; the full private reproducibility package preserves the exact frozen zip from R04, under its CC BY 4.0 terms. Request the archive if the provider remains unavailable. Catalogue: https://data.gov.ie/dataset/gsi-gemas-european-geochemical-data.
+2. Install packages: python -m pip install -r requirements.txt
+3. Run python parse_gemas.py; then python analyze.py, then python verify.py. Analysis is deterministic in inputs and seed; time-limited near-optimal witnesses may vary across systems. Can use TEST_COUNTRY=FRA and RESULTS_DIR=... for separate runs; merge by country.
+4. Extract results_frozen.zip to results/ for inspection or independent replay (replay requires source data prepared by step 3). Copy data/r04_portugal_scenario_scores.csv, data/r04_chemical_envelopes.csv, data/r04_proxy_certificates.csv from R04's data/results as specified in reference_replay.py; run python reference_replay.py for the baseline.
+5. The separate Portuguese wind audit uses NOAA NCEI GSOD, authoritative archive https://www.ncei.noaa.gov/access/search/datasets/global-summary-of-the-day/ . station_source/download_manifest.csv links the 131 pre-collection files; original CSVs are preserved in the Drive package. Station catalog and raw files required in station_source/raw; use the manifest SHA-256 for validation. Copy R04/data/portugal_monthly.zip as data/r04_portugal_monthly.zip. Run python portugal_station_audit.py. Four stations qualify for wind, none for joint precipitation coverage; only 17 matched sites. Do not fabricate continent-wide climate inputs.
+6. Run python build_app.py with data/sites.csv and frozen results. Open index.html or visit deployed explorer. Run node test_app_logic.js for all country-budget-rule-slack callbacks and comparison values. Optional full-browser Playwright test requires installed Chromium; no local binary was available.
+
+## Sources and scope
+- GSI GEMAS: CC BY 4.0. Parent study: Environments 13(11), 627 (2026), doi:10.3390/environments13110627.
+- NOAA NCEI Global Summary of the Day (DSI 3505), 1991–2005; source records and acquisition hashes preserved in Drive. Source product caveats and station spatial representativeness apply.
+- R04 archived NASA POWER and TerraClimate monthly data only for the independent station comparison.
+- WorldClim/TerraClimate regional/NASA POWER/Open-Meteo climate downloads for the four-country transfer failed (503). No climate values were fabricated and none enter the country-holdout score model.
+- Third-party data retain attribution/source terms. Original R05 code CC0. No manuscript has been published here.

@@ -1,0 +1,20 @@
+{
+  "climate_included": false,
+  "countries": [
+    "FRA",
+    "SPA",
+    "GER",
+    "ITA"
+  ],
+  "budgets": 12,
+  "model_certificates": 48,
+  "strict_infeasible": 47,
+  "envelopes": 324,
+  "sharp_numerical": 295,
+  "extrema_success": 618,
+  "small_problems": 12,
+  "enumerated_lists_unique": 4096,
+  "brute_force_extrema_verified": 648,
+  "random_draws": 12000,
+  "conditional_bootstrap_draws": 24000
+}

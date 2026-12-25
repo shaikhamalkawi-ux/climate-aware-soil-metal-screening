@@ -1,0 +1,18 @@
+{
+  "protocol": "R05, frozen before exposure of held-out model results",
+  "countries": ["PTG", "FRA", "SPA", "GER", "ITA"],
+  "outer_tests": ["FRA", "SPA", "GER", "ITA"],
+  "training": "PTG and other three countries; country held out completely; no coordinates as predictors",
+  "targets": ["CD","CO","CR","CU","FE","MN","NI","PB","ZN"],
+  "data": "GEMAS Ap AR fields as released; no substitution; exclude nonfinite and nonpositive targets only during evaluation; preserve low recorded concentrations; compare censored sensitivity",
+  "climate": "WorldClim 2.1 1970-2000 10 arc-min monthly normals, nearest containing pixel, no imputation; annual mean wind, annual rainfall, annual temperature; dry-wind heuristic for baselines",
+  "feature_groups": ["mag1","mag2","wind","rain","temp"],
+  "model": "StandardScaler and ridge multi-output log concentration, alpha grid [0.1,1,10,100,1000], spatial GroupKFold 5 folds on 200km equal-area LAEA blocks, 100 km training buffer around validation blocks (real coordinate distance), choose average log MSE; training-only target-scale smearing; scale predicted scores to 10000 quantized positive integer",
+  "optimization": "maximize minimum predicted retention across nine targets; normalized by each predicted top-k oracle; no held-out chemical input; exact rational thresholds; report solver statuses and numerical tolerances; if strict infeasibility unresolved do not claim exact",
+  "budgets": [0.10,0.25,0.40],
+  "slack": [0,0.01,0.05],
+  "baselines": ["magnetic 1", "magnetic 2", "climate dry-wind", "equal rank mixture", "mean predicted rank", "1000 seeded uniform random subsets"],
+  "ablation": "omit each of five predictors in turn; same alpha selection, fixed test population, re-optimize",
+  "uncertainty": "200km spatial block resampling, 2000 draws, fixed-list influence sensitivity using weighted selected contributions and frozen full-country target oracle; conditional, no confidence of retraining or independent seeds",
+  "tie": "ascending source ID for ranking; solver-reported witness with fixed input order, all-optimal and near-optimal envelopes separate"
+}

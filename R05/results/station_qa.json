@@ -1,0 +1,11 @@
+{
+  "station_year_files": 131,
+  "daily_rows": 42220,
+  "station_months": 1437,
+  "eligible_wind_stations": 4,
+  "eligible_joint_stations": 0,
+  "source": "NOAA GSOD",
+  "period": "1991-2005 (pre-collection)",
+  "distance_limit_km": 75,
+  "coverage": ">=80% days per month; >=36 of 45 months per season"
+}

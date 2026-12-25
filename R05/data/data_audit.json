@@ -1,0 +1,68 @@
+{
+  "source_sha256": "5d12bc896f2899ed405d1f41bec7a6648febb5d5ffc5de9ab9da8db14786f9b4",
+  "source_layer": "IE_GSI_GEMAS_Agricultural_Soil_Ap_Samples_AR_XRF_EU_WGS84",
+  "all_records": 2113,
+  "selected_rows": 716,
+  "country_counts": {
+    "FRA": 214,
+    "SPA": 203,
+    "GER": 145,
+    "ITA": 118,
+    "PTG": 36
+  },
+  "unique_ids": 716,
+  "max_geometry_coordinate_error_degrees": 3.948924742758209e-09,
+  "missing_targets": 0,
+  "nonpositive_targets": 0,
+  "min_recorded_values": {
+    "CD": {
+      "min": 0.005,
+      "n_min": 2
+    },
+    "CO": {
+      "min": 0.05,
+      "n_min": 1
+    },
+    "CR": {
+      "min": 0.39668902,
+      "n_min": 1
+    },
+    "CU": {
+      "min": 0.29916656,
+      "n_min": 1
+    },
+    "FE": {
+      "min": 404.502553,
+      "n_min": 1
+    },
+    "MN": {
+      "min": 1.62269444,
+      "n_min": 1
+    },
+    "NI": {
+      "min": 0.05,
+      "n_min": 1
+    },
+    "PB": {
+      "min": 2.21554792,
+      "n_min": 1
+    },
+    "ZN": {
+      "min": 2.75894374,
+      "n_min": 1
+    }
+  },
+  "negative_magnetic_values": {
+    "SUSCEPTIBI": 1,
+    "SUSCEPTI_1": 1
+  },
+  "blocks": {
+    "FRA": 21,
+    "GER": 16,
+    "ITA": 19,
+    "PTG": 6,
+    "SPA": 23
+  },
+  "source_licence": "CC BY 4.0, GSI GEMAS catalogue",
+  "archive_retrieval": "exact frozen R04 nested source, GSI live endpoint HTTP 503"
+}

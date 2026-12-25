@@ -1,3 +1,9 @@
+# R05 — Country-held-out soil assay portfolio audit
+
+[Latest release R05](R05/README.md) · [Live explorer](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/) · [R04 explorer](R04/index.html). Four withheld countries, 680 held-out source sites, 12 budgets, 324 chemical envelopes, 648 independently replayed witnesses and a separate pre-collection NOAA station wind audit. R05 provides both favorable and adverse results; it is not a pollution or exposure prediction. R01–R04 preserved.
+
+---
+
 # R04: All-optimal and near-optimal chemical retention bounds
 
 [Latest release: R04](R04/README.md) — independent Yunfu and Louisiana workbooks, integer proxy thresholds, 120 primary target-budget cells, 480 witness extrema and 516,979 independently enumerated candidate sets. [Live explorer](https://shaikhamalkawi-ux.github.io/climate-aware-soil-metal-screening/). All earlier releases preserved.
@@ -44,3 +50,4 @@ Al-Momani et al., *Quantifying Chemical-Target-Dependent Reversals in Magnetic V
 Meteorology: [NASA POWER Daily API](https://power.larc.nasa.gov/docs/services/api/temporal/daily/), POWER Data Access Viewer/API, underlying MERRA-2. Parameters and exact URLs are recorded by the fetch script. Regional meteorology is reanalysis, not local station or new soil measurements.
 
 New code is available under CC0 1.0; third-party data and prior study materials retain original rights and attribution. The draft conference manuscript is not distributed in this repository.
+

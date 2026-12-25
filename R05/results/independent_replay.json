@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "fixed_rule_target_cells_replayed": 864,
+  "envelope_witnesses_replayed": 648,
+  "spatial_fold_checks": 20,
+  "min_fold_distance_km": 100.00234389248837,
+  "min_outer_distance_km": 100.19201649673832,
+  "discrepancy_bounds_replayed": 108,
+  "max_quantization_abs_error": 1.655083798046686e-05
+}
