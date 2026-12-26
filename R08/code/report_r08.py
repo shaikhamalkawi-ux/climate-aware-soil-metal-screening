@@ -16,7 +16,7 @@ for typ,a,old in [('robust',r,'prior_gap'),('nominal',n,'prior_gap')]:
 stats['worst_target']={'cases':len(wd),'closed':int((wd.gap<=1e-5).sum()),'nonoverlap_cases':int(wd.frame.isin(core).sum()),'improved_pair_lower':int((wd.lower_bound-wd.paired_min_bound>1e-5).sum()),'max_gap_pp':100*wd.gap.max()}
 q=ca[ca.frame.isin(core)];stats['field']={'new_records':85,'depth_documented':30,'depth_unreported':31,'selected_stress':24,'eligible_all':3375,'evaluated_all':3339,'frames':37,'nonoverlap_conditions':9,'calibration_cases':len(q),'covered':int(q.whole_frame_covered.sum()),'gate_switches':int(q.gate.sum()),'oracle_gap_max':float(o.gap.max())}
 (R/'r08_metrics.json').write_text(json.dumps(stats,indent=2));a=stats['robust'];b=stats['nominal'];delta=1-a['new_mean_pp']/a['old_mean_pp'];print(json.dumps(stats,indent=2))
-(T/'r08_metrics.tex').write_text(r'\newcommand{\R08Abstract}{'+f"The tightened robust-family mean numerical gap falls from {a['old_mean_pp']:.2f} to {a['new_mean_pp']:.2f} percentage points ({100*delta:.1f}\\% reduction), and {a['new_closed']}/648 jobs close to tolerance $10^{{-5}}$ versus {a['old_closed']} before. "+'}\n')
+(T/'r08_metrics.tex').write_text(r'\newcommand{\REightAbstract}{'+f"The tightened robust-family mean numerical gap falls from {a['old_mean_pp']:.2f} to {a['new_mean_pp']:.2f} percentage points ({100*delta:.1f}\\% reduction), and {a['new_closed']}/648 jobs close to tolerance $10^{{-5}}$ versus {a['old_closed']} before. "+'}\n')
 def table_rows(frame):
  out=[]
  for frac in [.1,.25,.4]:
