@@ -1,0 +1,8 @@
+# R13: Robust decision certificates for magnetic screening in multi-metal soil assay selection
+Research evidence dashboard and new relative high-concentration detection audit. No new raw data or model training. The 38 distinct frames contain 3,359 evaluated specimens; 36 other specimens are training-only. All 228 maximin detection and 76 minimum-count objectives have checked witnesses and a separate numerical integer-feasibility check. The 461 open concentration-envelope objectives remain open.
+The percentile labels are within-frame retrospective measured labels (top quarter or decile, all ties), not regulatory limits. The measured-label oracle is not deployable. Budget fraction is an assay-count proxy, not money. Comparisons are equal-frame averages.
+- Open index.html or the R13 GitHub Pages route.
+- Public CSVs contain only pooled aggregates; specimen IDs, measurements, forecasts, and controlled raw source data are excluded.
+- Original code: detection_audit.py, verify_detection.py, build_presentation.py, build_app.py. The full detection and witness rerun requires the controlled author-review archive containing the earlier R06–R09 directories in the exact layout described in START_HERE.md. These files cannot be supplied publicly while source permissions remain unresolved. R10 source and code are preserved.
+- For an aggregate-only dashboard rebuild, run the build_app.py script with the R13/public directory containing distributed CSVs. Python 3.12, pandas, numpy, scipy, matplotlib.
+- Original code released under CC0; third-party material and datasets are subject to their own terms. No author manuscript or controlled input is included.
