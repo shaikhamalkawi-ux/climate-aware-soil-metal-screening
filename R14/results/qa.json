@@ -1,0 +1,16 @@
+{
+  "frames": 38,
+  "evaluated_specimens": 3359,
+  "frame_target_panels": 286,
+  "policy_trajectories": 1254,
+  "outcome_rows": 15048,
+  "mask_planning_checks": 5016,
+  "audit_count_intervals": 143000,
+  "count_interval_violations": 3,
+  "audit_trajectories": 760,
+  "any_recall_bound_violation_paths": 0,
+  "recall_bound_checks": 9120,
+  "recall_bound_violations": 0,
+  "certificate_stop_violations": 0,
+  "elapsed_seconds": 21.263659238815308
+}
