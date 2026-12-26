@@ -1,0 +1,1 @@
+CC0 1.0 Universal (public domain dedication) applies to the original R13 code only. See https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to third-party data or source materials.
