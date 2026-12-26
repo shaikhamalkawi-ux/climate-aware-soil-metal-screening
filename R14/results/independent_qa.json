@@ -1,0 +1,9 @@
+{
+  "exact_interval_comparisons": 1326,
+  "exact_coverage_checks": 2184,
+  "tiny_frame_audit_configurations": 42525,
+  "conditional_recall_checks": 85050,
+  "deterministic_recall_checks": 85050,
+  "masked_truth_invariance_checks": 120,
+  "pass_all": true
+}
