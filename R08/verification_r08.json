@@ -1,0 +1,7 @@
+{
+  "witness_replay_rows": 1296,
+  "independent_enumerated_topset_LP_jobs": 240,
+  "independent_worst_target_cases": 8,
+  "full_box_witness_replays": 8,
+  "source_archive_sha256": "d97b63ce1c9f6072cc157d82077a3818d145a95afd43d7e4cdfc95ec2c313cbf"
+}

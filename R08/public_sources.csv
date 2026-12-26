@@ -1,0 +1,5 @@
+frame,role,records,groups,panel,doi,license,scope
+Banjarmasin,NEW_SURFACE,30,6,CR;MN;FE;NI;CU;ZN,10.48084/etasr.13459,CC BY 4.0,"Industrial Banjarmasin, Indonesia; 5–15 cm, 30 distinct sample points in six location groups. Bulk XRF, mass χLF. Single external campaign; not probability sample."
+PolandSb24,NEW_STRESS,24,3,CD;CO;CR;CU;MN;PB;ZN;FE,10.1007/s10653-024-02086-0,CC BY 4.0,"24 selected samples, dump/WEEE/highway; cores selected at magnetic peaks and highway surface samples; exact depth unknown for highway. Selection-conditioned only."
+Ilorin31,NEW_SURFACE_DEPTH_UNREPORTED,31,2,MN;ZN;CD;PB;CU;FE;CR,10.1088/2515-7620/ab636a,CC BY 4.0,"Ilorin Nigeria, sampled topsoil with numeric depth unreported. 26 auto-station and 5 outside samples. Exact coordinate join of 4 tables; two strata, not 31 independent campaigns."
+IlorinStation26,SENSITIVITY,26,1,MN;ZN;CD;PB;CU;FE;CR,10.1088/2515-7620/ab636a,CC BY 4.0,"Overlapping station-only cohort of Ilorin31, excludes five outside samples; not additional evidence count."

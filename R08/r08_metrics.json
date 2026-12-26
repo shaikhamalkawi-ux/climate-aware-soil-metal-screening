@@ -1,0 +1,47 @@
+{
+  "robust": {
+    "jobs": 648,
+    "old_closed": 9,
+    "new_closed": 151,
+    "old_mean_pp": 15.358401299459157,
+    "new_mean_pp": 8.094280646596461,
+    "old_median_pp": 12.818421913224299,
+    "new_median_pp": 6.18594634889968,
+    "old_max_pp": 66.03945208671524,
+    "new_max_pp": 45.41575237112024,
+    "improved": 620
+  },
+  "nominal": {
+    "jobs": 648,
+    "old_closed": 610,
+    "new_closed": 642,
+    "old_mean_pp": 0.0367871520241587,
+    "new_mean_pp": 0.026638887284456052,
+    "old_median_pp": 0.0,
+    "new_median_pp": 0.0,
+    "old_max_pp": 16.09731386206644,
+    "new_max_pp": 16.09731386206644,
+    "improved": 35
+  },
+  "worst_target": {
+    "cases": 8,
+    "closed": 8,
+    "nonoverlap_cases": 6,
+    "improved_pair_lower": 0,
+    "max_gap_pp": 3.3306690738754696e-14
+  },
+  "field": {
+    "new_records": 85,
+    "depth_documented": 30,
+    "depth_unreported": 31,
+    "selected_stress": 24,
+    "eligible_all": 3375,
+    "evaluated_all": 3339,
+    "frames": 37,
+    "nonoverlap_conditions": 9,
+    "calibration_cases": 12,
+    "covered": 12,
+    "gate_switches": 0,
+    "oracle_gap_max": 1.0200000000182283e-06
+  }
+}
