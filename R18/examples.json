@@ -1,0 +1,152 @@
+{
+  "germany": {
+    "frame": "GER",
+    "n": 145,
+    "k": 58,
+    "budget": 0.4,
+    "targets": 9,
+    "boundary": false,
+    "policies": [
+      {
+        "policy": "magnetic",
+        "k": 58,
+        "common_with_magnetic": 58,
+        "same_set": true,
+        "measured_worst": 0.765367254450725,
+        "corner_worst": 0.07716990901853693,
+        "worst_target": "CU",
+        "conservative_pair_lower": 0.0,
+        "strict_all_targets": false
+      },
+      {
+        "policy": "robust",
+        "k": 58,
+        "common_with_magnetic": 36,
+        "same_set": false,
+        "measured_worst": 0.7542768351171033,
+        "corner_worst": 0.0865032456791607,
+        "worst_target": "CU",
+        "conservative_pair_lower": -1.0,
+        "strict_all_targets": false
+      },
+      {
+        "policy": "nominal",
+        "k": 58,
+        "common_with_magnetic": 33,
+        "same_set": false,
+        "measured_worst": 0.7638048344811948,
+        "corner_worst": 0.0857546219418381,
+        "worst_target": "CU",
+        "conservative_pair_lower": -1.0,
+        "strict_all_targets": false
+      }
+    ],
+    "extrema": [
+      {
+        "metal": "NI",
+        "direction": "min",
+        "measured_witness": 0.2496386248073214,
+        "outer_bound": 0.2496386048073147,
+        "gap": 2.0000006706322182e-08,
+        "box_lower": 0.06488779381483667,
+        "threshold": 0.0648774332593705
+      },
+      {
+        "metal": "CU",
+        "direction": "min",
+        "measured_witness": 0.3337831198455214,
+        "outer_bound": 0.3337830998455214,
+        "gap": 1.9999999989472883e-08,
+        "box_lower": 0.06489375144853221,
+        "threshold": 0.0648774332593705
+      },
+      {
+        "metal": "CU",
+        "direction": "max",
+        "measured_witness": 1.0,
+        "outer_bound": 1.0,
+        "gap": 0.0,
+        "box_lower": 0.07750792782246885,
+        "threshold": 0.0648774332593705
+      },
+      {
+        "metal": "NI",
+        "direction": "max",
+        "measured_witness": 1.0,
+        "outer_bound": 1.0000000000000002,
+        "gap": 2.220446049250313e-16,
+        "box_lower": 0.07992001984729984,
+        "threshold": 0.0648774332593705
+      }
+    ],
+    "relative_slack": 0.25,
+    "reference_corner": 0.0865032456791607
+  },
+  "hatch_point": {
+    "frame": "HatchPointSurface",
+    "n": 20,
+    "k": 2,
+    "budget": 0.1,
+    "targets": 8,
+    "boundary": true,
+    "policies": [
+      {
+        "policy": "magnetic",
+        "k": 2,
+        "common_with_magnetic": 2,
+        "same_set": true,
+        "measured_worst": 0.8,
+        "corner_worst": 0.07421951423950925,
+        "worst_target": "CR",
+        "conservative_pair_lower": 0.0,
+        "strict_all_targets": false
+      },
+      {
+        "policy": "robust",
+        "k": 2,
+        "common_with_magnetic": 2,
+        "same_set": true,
+        "measured_worst": 0.8,
+        "corner_worst": 0.07421951423950925,
+        "worst_target": "CR",
+        "conservative_pair_lower": 0.0,
+        "strict_all_targets": false
+      },
+      {
+        "policy": "nominal",
+        "k": 2,
+        "common_with_magnetic": 2,
+        "same_set": true,
+        "measured_worst": 0.8,
+        "corner_worst": 0.07421951423950925,
+        "worst_target": "CR",
+        "conservative_pair_lower": 0.0,
+        "strict_all_targets": false
+      },
+      {
+        "policy": "nom_rank_rf",
+        "k": 2,
+        "common_with_magnetic": 1,
+        "same_set": false,
+        "measured_worst": 0.8802395209580839,
+        "worst_target": "CR",
+        "note": "Nonchosen RF; measured-label result only. Its own frozen forecast box is not evaluated here."
+      }
+    ],
+    "measured_oracle": 0.8969465648854962,
+    "enumerated_lists": 190,
+    "measurement_centered_stress": [
+      {
+        "relative_box": 0.01,
+        "sharp_lower": 0.07127527123969873,
+        "sharp_upper": 0.07127527123969879
+      },
+      {
+        "relative_box": 0.05,
+        "sharp_lower": -0.0054674108077680805,
+        "sharp_upper": -0.005467210807768019
+      }
+    ]
+  },
+  "source": "R17 frozen archive; German GEMAS and USGS OFR 2009-1219. Retrospective only."
+}
