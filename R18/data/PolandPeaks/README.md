@@ -1,0 +1,11 @@
+# PolandPeaks — attributed numerical extract
+
+This is the exact 16-record PolandPeaks analytical input used in the 131p2 Env research project (Ghassan Malkawi and colleagues). It is an attributed third-party numerical extract, not newly collected data.
+
+**Source:** Maria Magdalena Szuszkiewicz, Adam Łukasik, and Marcin Szuszkiewicz (2020). *Environmental magnetism: application of integrated geophysical and geochemical techniques to assess the anthropopressure degree in the regions of historical mining activity (Upper Silesian Conurbation, Southern Poland).* Przegląd Geofizyczny, vol. 65, issues 3–4, Table 1. DOI: https://doi.org/10.32045/PG-2020-014
+
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. The journal's official licensing policy states that its articles are published under CC BY 4.0: https://ptgeof.pl/?page_id=2141. The article is listed in the 2020 issue: https://ptgeof.pl/?page_id=600. Credit the original authors and source, link to the license, and indicate modifications when reusing this extract. The original project code's CC0 dedication does not apply to this third-party dataset.
+
+**Selection and transformations:** CSV transcription of all 16 numerical observations from Table 1. Original sample numbers are retained in `id`; the original site labels are encoded in `group` (TG: Tarnowskie Góry urban park, samples 1–8; B: Segiet nature reserve in Bytom, samples 9–16). `mag` retains the printed mass magnetic susceptibility values (Table 1 labels the unit m³·kg⁻¹), without rescaling or reinterpretation. CD, CO, CR, CU, FE, MN, NI, PB, ZN retain the printed mg·kg⁻¹ values. The unused Ag and frequency-dependent susceptibility columns were omitted. No coordinates, figures, article text or original PDF are redistributed. These are selected magnetic-peak-related specimens, not a random or spatially representative population.
+
+**Verification:** independent PDF readback matched all 160 numerical cells and 16 sample and group identifiers. CSV SHA-256: c979e301279fd2d4c4dbc4e7ab9994b7d3505e23e9561a273af680ff6474703a. Rights check dated 2026-12-27; article-specific DOI and journal-wide policy checked.
